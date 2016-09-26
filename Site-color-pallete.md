@@ -1,0 +1,1 @@
+![Color pallete](https://cloud.githubusercontent.com/assets/10400420/18705683/cdab244e-7ff7-11e6-8688-1a39f4119ff4.png)
